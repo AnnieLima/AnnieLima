@@ -22,4 +22,4 @@ To get a quote, send me your research question, a description of the data and yo
 
 ---
 
-**Em português:** sou doutora em Ciências Florestais (UnB) e faço análises de dados reprodutíveis em R para pesquisa e projetos ambientais. Para um orçamento, envie a pergunta, uma descrição dos dados e o prazo.
+**Em português:** Sou doutora em Ciências Florestais (UnB) e faço análises de dados reprodutíveis em R para pesquisa e projetos ambientais. Para um orçamento, envie a pergunta, uma descrição dos dados e o prazo.
