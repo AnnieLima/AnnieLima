@@ -1,18 +1,25 @@
- 👋 Hi, I’m @AnnieLima
- 
- 👀 I’m interested in Data Science 
- 
- 🌱 I’m currently learning how to code in Python and R
- 
-:scroll: I’m looking to collaborate on different projects to amplify my skills 
- 
-:compass: Brasília - Brazil
- 
- 
- [![Linkedin Badge](https://img.shields.io/badge/AnnieLima-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&link=https://www.linkedin.com/in/annie-de-lima/)](https://www.linkedin.com/in/annie-de-lima/)
- [![Gmail Badge](https://img.shields.io/badge/annie.karolinelima-D14836?style=for-the-badge&logo=gmail&logoColor=white&link=mailto:annie.karolinelima@gmail.com)](mailto:annie.karolinelima@gmail.com)
+# Hi, I'm Annie
 
-<!---
-AnnieLima/AnnieLima is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+**I turn research and field data into reproducible R analyses, ready to publish or act on.**
+
+PhD in Forest Sciences (University of Brasília) and MBA in Data Science and Analytics (USP/Esalq). I work in English and Portuguese.
+
+ ## How I can help
+
+<!-- Publish this section only after clearing outside work with your employer. -->
+
+- **Statistical review:** a check of your methods and code, with a short written report
+- **Analysis for papers and theses:** data cleaning, models, tables, figures and a methods summary
+- **Spreadsheet to report:** clean data and a report that updates itself
+
+You receive the commented script, the figures and a plain-language explanation of the results. I do not write theses or papers for others to sign.
+
+## Contact
+
+[Email](mailto:YOUR_EMAIL) | [LinkedIn](https://www.linkedin.com/in/annie-cavalcante/) | [ORCID](https://orcid.org/0000-0002-1838-1054)
+
+To get a quote, send me your research question, a description of the data and your deadline.
+
+---
+
+**Em português:** sou doutora em Ciências Florestais (UnB) e faço análises de dados reprodutíveis em R para pesquisa e projetos ambientais. Para um orçamento, envie a pergunta, uma descrição dos dados e o prazo.
